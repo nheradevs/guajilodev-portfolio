@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Cómo apliqué el OWASP Top 10 en este sitio — Guajilodev</title>
+  <meta name="description" content="Cómo apliqué el OWASP Top 10 en este sitio: qué controles puse, qué dejé fuera y cómo lo verifiqué antes de publicar.">
+  <link rel="canonical" href="https://guajilodev.com/blog-owasp">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="Guajilodev">
+  <meta property="og:locale" content="es_ES">
+  <meta property="og:locale:alternate" content="en_US">
+  <meta property="og:title" content="Cómo apliqué el OWASP Top 10 en este sitio — Guajilodev">
+  <meta property="og:description" content="Cómo apliqué el OWASP Top 10 en este sitio: qué controles puse, qué dejé fuera y cómo lo verifiqué antes de publicar.">
+  <meta property="og:url" content="https://guajilodev.com/blog-owasp">
+  <meta property="og:image" content="https://guajilodev.com/assets/article-owasp.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Cómo apliqué el OWASP Top 10 en este sitio — Guajilodev">
+  <meta name="twitter:description" content="Cómo apliqué el OWASP Top 10 en este sitio: qué controles puse, qué dejé fuera y cómo lo verifiqué antes de publicar.">
+  <meta name="twitter:image" content="https://guajilodev.com/assets/article-owasp.jpg">
+  <link rel="preload" href="assets/fonts/bricolage-grotesque-a79fdb52d4-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fonts/karla-3b1eb09a53-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="fonts.css">
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="pages.css">
+</head>
+<body class="page-inner">
+  <div class="page-wrapper">
+    <section class="subpage-hero" id="inicio">
+      <div class="hero-backdrop" aria-hidden="true">
+        <img src="assets/hero-bg.jpg" alt="" class="hero-backdrop-img" width="1024" height="682" fetchpriority="high" decoding="async">
+        <div class="hero-overlay-vignette"></div>
+        <div class="hero-overlay-bottom-fade"></div>
+      </div>
+
+      <header class="site-header is-wide">
+        <div class="container header-inner">
+          <a href="index.html" class="brand-wordmark" aria-label="Guajilodev — Inicio">Guajilodev</a>
+          <nav class="primary-nav" aria-label="Navegación principal">
+            <button type="button" class="menu-button" popovertarget="site-menu" popovertargetaction="toggle" aria-controls="site-menu" aria-expanded="false">
+              <svg width="18" height="14" viewBox="0 0 18 14" fill="none" aria-hidden="true">
+                <path d="M1 1.5h16M1 7h16M1 12.5h16" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
+              </svg>
+              <span data-i18n="menuLabel">Menú</span>
+            </button>
+            <ul id="site-menu" class="nav-list">
+              <li><a href="casos.html" class="nav-link" data-i18n="navCases">Casos</a></li>
+              <li><a href="ia.html" class="nav-link" data-i18n="navAi">IA</a></li>
+              <li><a href="blog.html" class="nav-link is-current" aria-current="page" data-i18n="navBlog">Blog</a></li>
+              <li><a href="sobre-mi.html" class="nav-link" data-i18n="navAbout">Sobre mí</a></li>
+              <li><a href="contacto.html" class="nav-link" data-i18n="navContact">Contacto</a></li>
+            </ul>
+          </nav>
+          <div class="auth-actions" role="group" aria-label="Idioma">
+            <button type="button" class="auth-btn is-active" data-lang="es" aria-pressed="true">ES</button>
+            <span class="vertical-divider" aria-hidden="true"></span>
+            <button type="button" class="auth-btn" data-lang="en" aria-pressed="false">EN</button>
+          </div>
+        </div>
+      </header>
+
+      <div class="container article-hero-inner">
+        <a href="blog.html" class="back-to-blog" data-i18n="backToBlog">&larr; Volver al blog</a>
+        <h1 class="subpage-title" data-i18n="owaspH1">Cómo apliqué el OWASP Top 10 en este sitio</h1>
+        <p class="article-hero-meta" data-i18n="owaspMeta">6 de diciembre de 2026, por José Tovar</p>
+      </div>
+    </section>
+
+    <main>
+      <section class="inner-section">
+        <div class="container">
+          <div class="article-layout">
+            <article class="solid-card bg-cornsilk article-sheet">
+              <figure class="article-cover">
+                <img src="assets/article-owasp.jpg" alt="Seguridad OWASP Top 10 aplicada a sitios estáticos" width="1376" height="768" loading="eager">
+              </figure>
+
+              <div class="article-prose">
+                <p data-i18n="owaspP1">
+                  Cuando alguien escucha «sitio estático» suele asumir que no hay nada que proteger porque no existe base de datos ni login. Es una verdad a medias, y las verdades a medias suelen terminar en problemas absurdos. Aunque una página solo entregue HTML, CSS y JavaScript, sigue ejecutándose en el navegador de quien la visita.
+                </p>
+
+                <h2 data-i18n="owaspH2_1">Qué sí se puede proteger (y cómo ayuda a quien navega)</h2>
+                <p data-i18n="owaspP2">
+                  El objetivo de aplicar criterios de seguridad como el OWASP Top 10 en una web sencilla no es presumir siglas, sino garantizar que el visitante vea exactamente el contenido que publicaste y no un script colado por un tercero.
+                </p>
+
+                <ul>
+                  <li data-i18n-html="owaspLi1"><strong>Política de seguridad de contenido (CSP):</strong> define desde qué orígenes puede cargarse código, estilos o imágenes. Si mañana alguien intenta inyectar un script externo no autorizado, el navegador lo bloquea antes de ejecutarlo.</li>
+                  <li data-i18n-html="owaspLi2"><strong>Cero dependencias innecesarias:</strong> cada librería externa que agregas es código de otra persona corriendo en tu sitio. Usar HTML, CSS y JavaScript nativos reduce la superficie de ataque y hace que la página cargue rápido sin depender de servidores ajenos.</li>
+                  <li data-i18n-html="owaspLi3"><strong>Cabeceras HTTP claras:</strong> configurar encabezados como X-Content-Type-Options, Referrer-Policy y enlaces externos con rel="noopener noreferrer" evita fugas innecesarias de contexto y secuestro de pestañas.</li>
+                  <li data-i18n-html="owaspLi4"><strong>Sin cookies ni rastreadores ocultos:</strong> si no recolectas datos personales innecesarios, tampoco los expones. Menos datos guardados significa menos riesgo para el usuario y menos dolores de cabeza legales para la empresa.</li>
+                </ul>
+
+                <h2 data-i18n="owaspH2_2">Lo que un sitio estático no puede resolver por sí solo</h2>
+                <p data-i18n="owaspP3">
+                  Aquí conviene ser honesto: las cabeceras HTTP y un HTML limpio no protegen el equipo infectado del visitante, no reemplazan la seguridad de tu cuenta en el proveedor de hosting ni te salvan si subes contraseñas o llaves privadas por error al repositorio.
+                </p>
+
+                <div class="solid-card bg-gold article-callout">
+                  <p data-i18n="owaspCallout">
+                    La seguridad básica no requiere comprar herramientas caras: empieza por no subir basura, reducir dependencias y configurar bien el servidor que entrega tus archivos.
+                  </p>
+                </div>
+
+                <h2 data-i18n="owaspH2_3">Por qué le importa esto a un negocio</h2>
+                <p data-i18n="owaspP4">
+                  Un sitio corporativo o un portafolio con scripts rotos o inyectados daña la confianza en dos segundos. Mantener la arquitectura limpia hace que la web no se caiga, cargue rápido en cualquier conexión y no dependa de actualizar cincuenta paquetes cada semana para tapar fallas.
+                </p>
+              </div>
+            </article>
+
+            <aside class="article-aside">
+              <div class="solid-card bg-papaya article-aside-card">
+                <h3 data-i18n="articleAuthorTitle">Escrito por José Tovar</h3>
+                <p data-i18n="articleAuthorCopy">
+                  Desarrollador full stack desde 2011. Escribo sobre lo que realmente funciona en producción y lo que conviene evitar antes de perder tiempo y presupuesto.
+                </p>
+              </div>
+
+              <div class="solid-card bg-beige article-aside-card">
+                <h3 data-i18n="otherArticles">Otros artículos</h3>
+                <ul class="article-next-list">
+                  <li><a href="blog-cuando-no-ia.html" data-i18n="art2Title">Cuándo no usar IA</a></li>
+                  <li><a href="blog-auditar-ia.html" data-i18n="art3Title">Cómo audito el código que escribe un modelo</a></li>
+                </ul>
+              </div>
+            </aside>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="footer-backdrop" aria-hidden="true">
+        <img src="assets/footer-mesh.jpg" alt="" class="footer-backdrop-img" width="1024" height="576" loading="lazy" decoding="async">
+        <div class="footer-overlay-fade"></div>
+      </div>
+
+      <div class="container footer-content">
+        <a href="#inicio" class="footer-wordmark" aria-label="Volver arriba — Guajilodev">Guajilodev</a>
+        <div class="footer-meta-row">
+          <p class="footer-copyright" data-i18n="footerCopyright">&copy; 2027 José Tovar</p>
+          <span class="vertical-divider vertical-divider--footer" aria-hidden="true"></span>
+          <nav class="footer-nav" aria-label="Enlaces de contacto">
+            <a href="mailto:guajilodev@proton.me" class="footer-link" data-i18n="footerEmail">Correo</a>
+            <a href="https://www.linkedin.com/in/jose-luis-tovar-fernandez/" class="footer-link" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+            <a href="https://github.com/Guajilodev" class="footer-link" target="_blank" rel="noopener noreferrer">GitHub</a>
+          </nav>
+        </div>
+      </div>
+    </footer>
+  </div>
+
+  <script src="script.js" defer></script>
+</body>
+</html>
