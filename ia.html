@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>IA aplicada y revisión de código · José Tovar</title>
+  <meta name="description" content="IA aplicada y revisión de código: integración por API, agentes con permisos mínimos y validación humana antes de tocar datos reales.">
+  <link rel="canonical" href="https://guajilodev.com/ia">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Guajilodev">
+  <meta property="og:locale" content="es_ES">
+  <meta property="og:locale:alternate" content="en_US">
+  <meta property="og:title" content="IA aplicada y revisión de código · José Tovar">
+  <meta property="og:description" content="IA aplicada y revisión de código: integración por API, agentes con permisos mínimos y validación humana antes de tocar datos reales.">
+  <meta property="og:url" content="https://guajilodev.com/ia">
+  <meta property="og:image" content="https://guajilodev.com/assets/hero-bg.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="IA aplicada y revisión de código · José Tovar">
+  <meta name="twitter:description" content="IA aplicada y revisión de código: integración por API, agentes con permisos mínimos y validación humana antes de tocar datos reales.">
+  <meta name="twitter:image" content="https://guajilodev.com/assets/hero-bg.jpg">
+  <link rel="preload" href="assets/fonts/bricolage-grotesque-a79fdb52d4-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fonts/karla-3b1eb09a53-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="fonts.css">
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="pages.css">
+</head>
+<body class="page-inner">
+  <div class="page-wrapper">
+    <section class="subpage-hero" id="inicio">
+      <div class="hero-backdrop" aria-hidden="true">
+        <img src="assets/hero-bg.jpg" alt="" class="hero-backdrop-img" width="1024" height="682" fetchpriority="high" decoding="async">
+        <div class="hero-overlay-vignette"></div>
+        <div class="hero-overlay-bottom-fade"></div>
+      </div>
+
+      <header class="site-header is-wide">
+        <div class="container header-inner">
+          <a href="index.html" class="brand-wordmark" aria-label="Guajilodev — Inicio">Guajilodev</a>
+          <nav class="primary-nav" aria-label="Navegación principal">
+            <button type="button" class="menu-button" popovertarget="site-menu" popovertargetaction="toggle" aria-controls="site-menu" aria-expanded="false">
+              <svg width="18" height="14" viewBox="0 0 18 14" fill="none" aria-hidden="true">
+                <path d="M1 1.5h16M1 7h16M1 12.5h16" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
+              </svg>
+              <span data-i18n="menuLabel">Menú</span>
+            </button>
+            <ul id="site-menu" class="nav-list">
+              <li><a href="casos.html" class="nav-link" data-i18n="navCases">Casos</a></li>
+              <li><a href="ia.html" class="nav-link is-current" aria-current="page" data-i18n="navAi">IA</a></li>
+              <li><a href="blog.html" class="nav-link" data-i18n="navBlog">Blog</a></li>
+              <li><a href="sobre-mi.html" class="nav-link" data-i18n="navAbout">Sobre mí</a></li>
+              <li><a href="contacto.html" class="nav-link" data-i18n="navContact">Contacto</a></li>
+            </ul>
+          </nav>
+          <div class="auth-actions" role="group" aria-label="Idioma">
+            <button type="button" class="auth-btn is-active" data-lang="es" aria-pressed="true">ES</button>
+            <span class="vertical-divider" aria-hidden="true"></span>
+            <button type="button" class="auth-btn" data-lang="en" aria-pressed="false">EN</button>
+          </div>
+        </div>
+      </header>
+
+      <div class="container subpage-hero-inner">
+        <h1 class="subpage-title" data-i18n="aiPageTitle">IA aplicada, sin magia ni fe ciega.</h1>
+        <p class="subpage-lead" data-i18n="aiPageLead">
+          Uso modelos, agentes y servidores MCP en sistemas reales cuando ahorran trabajo de verdad. Si la solución correcta es código normal o arreglar una tabla, te lo digo antes de que pagues tokens innecesarios.
+        </p>
+      </div>
+    </section>
+
+    <main>
+      <section class="inner-section">
+        <div class="container">
+          <div class="ia-split-stage">
+            <div class="ia-split-col">
+              <article class="solid-card bg-cornsilk ia-split-item">
+                <h2 data-i18n="ai1Title">Modelos dentro del trabajo diario</h2>
+                <p data-i18n="ai1Desc">
+                  Conecto modelos por API a las herramientas que el equipo ya usa todos los días para clasificar texto libre, extraer datos de documentos o preparar borradores que luego una persona valida.
+                </p>
+                <span class="ia-split-rule" data-i18n="ai1Rule">Si la tarea pasa una vez al mes, no hace falta un modelo: un script simple cuesta menos y falla menos.</span>
+              </article>
+
+              <article class="solid-card bg-dry-sage ia-split-item">
+                <h2 data-i18n="ai2Title">Agentes con permisos claros</h2>
+                <p data-i18n="ai2Desc">
+                  Un agente solo recibe las herramientas mínimas para su trabajo, con registro de todo lo que ejecuta y confirmación humana antes de modificar datos reales o escribir hacia afuera.
+                </p>
+                <span class="ia-split-rule" data-i18n="ai2Rule">Darle permisos libres a un agente no es innovación, es agendar un incidente.</span>
+              </article>
+            </div>
+
+            <article class="ia-center-visual">
+              <img src="assets/article-audit.jpg" alt="Inspección y auditoría de código generado por IA" width="1376" height="768" loading="lazy">
+              <div class="ia-center-scrim" aria-hidden="true"></div>
+              <div class="ia-center-overlay">
+                <h2 data-i18n="ai4Title">Revisión del código generado</h2>
+                <p data-i18n="ai4Desc">
+                  Un modelo escribe código en dos segundos, pero no responde cuando se cae la aplicación a las tres de la mañana. Reviso entradas, contratos, errores, dependencias, secretos y pruebas antes de subirlo.
+                </p>
+              </div>
+            </article>
+
+            <div class="ia-split-col">
+              <article class="solid-card bg-papaya ia-split-item">
+                <h2 data-i18n="ai3Title">Servidores MCP</h2>
+                <p data-i18n="ai3Desc">
+                  Conecto modelos con herramientas y datos internos mediante MCP, usando credenciales propias y accesos de solo lectura cuando la tarea no requiere modificar nada.
+                </p>
+                <span class="ia-split-rule" data-i18n="ai3Rule">Lo que el agente no puede leer, no puede filtrar por accidente.</span>
+              </article>
+
+              <article class="solid-card bg-beige ia-split-item">
+                <h2 data-i18n="ai5Title">Cuándo decir que no a la IA</h2>
+                <p data-i18n="ai5Desc">
+                  Ningún prompt arregla un índice faltante en PostgreSQL, un modelo de datos mal armado ni un proceso que nadie dentro de la empresa sabe explicar.
+                </p>
+                <span class="ia-split-rule" data-i18n="ai5Rule">Cuando el problema se resuelve con ingeniería clásica y no con IA, lo digo directo.</span>
+              </article>
+            </div>
+          </div>
+
+          <div class="ia-bottom-bento">
+            <article class="solid-card bg-jasmine ia-bento-wide">
+              <h2 data-i18n="guardrailsTitle">Qué datos nunca salen de tu entorno</h2>
+              <p data-i18n="guardrailsDesc">
+                Nunca envío a proveedores externos credenciales, claves ni secretos, tampoco datos personales de clientes sin autorización explícita ni código confidencial por contrato. Antes de conectar una API, reviso exactamente qué sale y qué conserva el proveedor.
+              </p>
+            </article>
+
+            <article class="solid-card bg-dust ia-bento-wide">
+              <h2 data-i18n="aiQuoteShort">Rápido no es lo mismo que bien hecho.</h2>
+              <p data-i18n="aiHonestNote">
+                Todavía no publico un caso detallado de IA aplicada porque no voy a inventar uno para llenar espacio. Cuando tenga uno que pueda contarse sin romper confidencialidad, aparecerá aquí.
+              </p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="inner-section">
+        <div class="container">
+          <div class="section-bar">
+            <h2 class="section-bar-title" data-i18n="auditSectionTitle">Ejemplo de revisión.</h2>
+            <p class="section-bar-note" data-i18n="auditSectionSubtitle">
+              «El modelo lo generó en tres segundos y funcionaba en mi computadora.» Aquí se ve por qué eso no alcanza para subirlo a producción.
+            </p>
+          </div>
+
+          <div class="audit-checklist-grid">
+            <div class="solid-card bg-cornsilk audit-check-cell">
+              <span class="audit-check-name" data-i18n="chk1">Validación de entrada</span>
+            </div>
+            <div class="solid-card bg-beige audit-check-cell">
+              <span class="audit-check-name" data-i18n="chk2">Contratos</span>
+            </div>
+            <div class="solid-card bg-papaya audit-check-cell">
+              <span class="audit-check-name" data-i18n="chk3">Manejo de errores</span>
+            </div>
+            <div class="solid-card bg-dry-sage audit-check-cell">
+              <span class="audit-check-name" data-i18n="chk4">Dependencias</span>
+            </div>
+            <div class="solid-card bg-apricot audit-check-cell">
+              <span class="audit-check-name" data-i18n="chk5">Secretos</span>
+            </div>
+            <div class="solid-card bg-dust audit-check-cell">
+              <span class="audit-check-name" data-i18n="chk6">Pruebas</span>
+            </div>
+          </div>
+
+          <div class="code-review-grid">
+            <article class="code-window bg-papaya">
+              <header class="code-window-bar">
+                <h3 class="code-window-title" data-i18n="auditBeforeLabel">Lo que propuso el modelo</h3>
+                <span class="code-window-status code-window-status--warn" data-i18n="auditBeforeBadge">Inseguro</span>
+              </header>
+              <div class="code-window-body">
+                <pre><code>def buscar_ventas(request):
+    cliente = request.args["cliente"]
+    sql = f"SELECT * FROM ventas WHERE cliente = '{cliente}'"
+    return db.execute(sql).fetchall()</code></pre>
+              </div>
+              <p class="code-window-foot" data-i18n="auditBeforeNote">
+                Permite inyección SQL por concatenar el texto directo en la consulta, trae todas las columnas con SELECT *, no pone límite de filas y se rompe si falta el parámetro.
+              </p>
+            </article>
+
+            <article class="code-window bg-beige">
+              <header class="code-window-bar">
+                <h3 class="code-window-title" data-i18n="auditAfterLabel">Después de revisarlo</h3>
+                <span class="code-window-status code-window-status--ok" data-i18n="auditAfterBadge">Corregido</span>
+              </header>
+              <div class="code-window-body">
+                <pre><code>def buscar_ventas(request):
+    cliente = (request.args.get("cliente") or "").strip()
+    if not cliente:
+        return {"error": "cliente requerido"}, 400
+    sql = (
+        "SELECT id, fecha, total FROM ventas "
+        "WHERE cliente = %s LIMIT 100"
+    )
+    return db.execute(sql, (cliente,)).fetchall()</code></pre>
+              </div>
+              <p class="code-window-foot" data-i18n="auditAfterNote">
+                Usa consulta parametrizada para cerrar la inyección, valida la entrada devolviendo error 400, pide solo las columnas necesarias y limita a 100 filas. Igual, sin pruebas automáticas todavía no pasa a producción.
+              </p>
+            </article>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="footer-backdrop" aria-hidden="true">
+        <img src="assets/footer-mesh.jpg" alt="" class="footer-backdrop-img" width="1024" height="576" loading="lazy" decoding="async">
+        <div class="footer-overlay-fade"></div>
+      </div>
+
+      <div class="container footer-content">
+        <a href="#inicio" class="footer-wordmark" aria-label="Volver arriba — Guajilodev">Guajilodev</a>
+        <div class="footer-meta-row">
+          <p class="footer-copyright" data-i18n="footerCopyright">&copy; 2027 José Tovar</p>
+          <span class="vertical-divider vertical-divider--footer" aria-hidden="true"></span>
+          <nav class="footer-nav" aria-label="Enlaces de contacto">
+            <a href="mailto:guajilodev@proton.me" class="footer-link" data-i18n="footerEmail">Correo</a>
+            <a href="https://www.linkedin.com/in/jose-luis-tovar-fernandez/" class="footer-link" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+            <a href="https://github.com/Guajilodev" class="footer-link" target="_blank" rel="noopener noreferrer">GitHub</a>
+          </nav>
+        </div>
+      </div>
+    </footer>
+  </div>
+
+  <script src="script.js" defer></script>
+</body>
+</html>

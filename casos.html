@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Casos de trabajo · José Tovar</title>
+  <meta name="description" content="Casos de trabajo: qué había antes, qué construí y cómo quedó. Plataformas transaccionales, backends, modelos de datos y automatización.">
+  <link rel="canonical" href="https://guajilodev.com/casos">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Guajilodev">
+  <meta property="og:locale" content="es_ES">
+  <meta property="og:locale:alternate" content="en_US">
+  <meta property="og:title" content="Casos de trabajo · José Tovar">
+  <meta property="og:description" content="Casos de trabajo: qué había antes, qué construí y cómo quedó. Plataformas transaccionales, backends, modelos de datos y automatización.">
+  <meta property="og:url" content="https://guajilodev.com/casos">
+  <meta property="og:image" content="https://guajilodev.com/assets/card-licitaciones.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Casos de trabajo · José Tovar">
+  <meta name="twitter:description" content="Casos de trabajo: qué había antes, qué construí y cómo quedó. Plataformas transaccionales, backends, modelos de datos y automatización.">
+  <meta name="twitter:image" content="https://guajilodev.com/assets/card-licitaciones.png">
+  <link rel="preload" href="assets/fonts/bricolage-grotesque-a79fdb52d4-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fonts/karla-3b1eb09a53-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="fonts.css">
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="pages.css">
+</head>
+<body class="page-inner">
+  <div class="page-wrapper">
+    <section class="subpage-hero" id="inicio">
+      <div class="hero-backdrop" aria-hidden="true">
+        <img src="assets/hero-bg.jpg" alt="" class="hero-backdrop-img" width="1024" height="682" fetchpriority="high" decoding="async">
+        <div class="hero-overlay-vignette"></div>
+        <div class="hero-overlay-bottom-fade"></div>
+      </div>
+
+      <header class="site-header is-wide">
+        <div class="container header-inner">
+          <a href="index.html" class="brand-wordmark" aria-label="Guajilodev — Inicio">Guajilodev</a>
+          <nav class="primary-nav" aria-label="Navegación principal">
+            <button type="button" class="menu-button" popovertarget="site-menu" popovertargetaction="toggle" aria-controls="site-menu" aria-expanded="false">
+              <svg width="18" height="14" viewBox="0 0 18 14" fill="none" aria-hidden="true">
+                <path d="M1 1.5h16M1 7h16M1 12.5h16" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
+              </svg>
+              <span data-i18n="menuLabel">Menú</span>
+            </button>
+            <ul id="site-menu" class="nav-list">
+              <li><a href="casos.html" class="nav-link is-current" aria-current="page" data-i18n="navCases">Casos</a></li>
+              <li><a href="ia.html" class="nav-link" data-i18n="navAi">IA</a></li>
+              <li><a href="blog.html" class="nav-link" data-i18n="navBlog">Blog</a></li>
+              <li><a href="sobre-mi.html" class="nav-link" data-i18n="navAbout">Sobre mí</a></li>
+              <li><a href="contacto.html" class="nav-link" data-i18n="navContact">Contacto</a></li>
+            </ul>
+          </nav>
+          <div class="auth-actions" role="group" aria-label="Idioma">
+            <button type="button" class="auth-btn is-active" data-lang="es" aria-pressed="true">ES</button>
+            <span class="vertical-divider" aria-hidden="true"></span>
+            <button type="button" class="auth-btn" data-lang="en" aria-pressed="false">EN</button>
+          </div>
+        </div>
+      </header>
+
+      <div class="container subpage-hero-inner">
+        <h1 class="subpage-title" data-i18n="casesPageTitle">Casos: qué había y cómo quedó.</h1>
+        <p class="subpage-lead" data-i18n="casesPageLead">
+          Cada proyecto explica qué necesitaba el negocio, qué construí o corregí y qué herramientas se usaron. No muestro capturas privadas ni nombres de clientes porque la confidencialidad no es opcional.
+        </p>
+      </div>
+    </section>
+
+    <main>
+      <section class="inner-section">
+        <div class="container">
+          <div class="cases-showcase-split">
+            <aside class="solid-card bg-cornsilk cases-editorial-rail">
+              <h2 class="cases-rail-title" data-i18n="casesRailTitle">Trabajo real, no demos de fin de semana</h2>
+              <p class="cases-rail-copy" data-i18n="casesRailCopy">
+                Haz clic en cualquier caso para leer el detalle completo. Si un sistema ya factura y tiene usuarios encima, improvisar sale caro.
+              </p>
+            </aside>
+
+            <div class="cases-tall-grid">
+              <article class="solid-card bg-beige case-editorial-card" data-gallery-index="0" tabindex="0" role="button">
+                <div class="case-editorial-art">
+                  <img src="assets/card-canal-b2b.png" alt="Ilustración Canal B2B" width="1024" height="1024" loading="lazy">
+                </div>
+                <p class="case-location" data-i18n="card0Meta">Chile, 2022–2023</p>
+                <h2 data-i18n="caseDetail1Title">Canal B2B de telecomunicaciones</h2>
+                <p class="case-editorial-desc" data-i18n="caseDetail1Ctx">El área comercial dependía de aplicaciones antiguas para vender y facturar, y cada cambio corría el riesgo de frenar la operación diaria.</p>
+                <p class="case-editorial-desc" data-i18n="caseDetail1Work">Optimicé los componentes en Java 8 y JSP para que el sistema respondiera estable, integré APIs externas para evitar cargas manuales y acompañé el desarrollo de aplicaciones nuevas.</p>
+                <div class="case-editorial-foot">
+                  <span class="case-editorial-stack" data-i18n="caseStack0">Java 8, JSP y APIs REST.</span>
+                  <span class="case-arrow-btn" aria-hidden="true">&rarr;</span>
+                </div>
+              </article>
+
+              <article class="solid-card bg-papaya case-editorial-card" data-gallery-index="1" tabindex="0" role="button">
+                <div class="case-editorial-art">
+                  <img src="assets/card-licitaciones.png" alt="Ilustración Compras, licitaciones y subastas" width="1024" height="1024" loading="lazy">
+                </div>
+                <p class="case-location" data-i18n="card1Meta">Argentina, 2022</p>
+                <h2 data-i18n="caseDetail2Title">Compras, licitaciones y subastas</h2>
+                <p class="case-editorial-desc" data-i18n="caseDetail2Ctx">Una plataforma transaccional donde varias áreas gestionaban compras, licitaciones y usuarios al mismo tiempo, necesitando que los datos coincidieran entre módulos.</p>
+                <p class="case-editorial-desc" data-i18n="caseDetail2Work">Construí servicios backend en Spring Boot, vistas en React y APIs REST sobre PostgreSQL para que cada módulo consultara la misma fuente de verdad sin duplicar información.</p>
+                <div class="case-editorial-foot">
+                  <span class="case-editorial-stack" data-i18n="caseStack1">Spring Boot, React y PostgreSQL.</span>
+                  <span class="case-arrow-btn" aria-hidden="true">&rarr;</span>
+                </div>
+              </article>
+
+              <article class="solid-card bg-dry-sage case-editorial-card" data-gallery-index="2" tabindex="0" role="button">
+                <div class="case-editorial-art">
+                  <img src="assets/card-horas-extras.png" alt="Ilustración Control de horas extras" width="1024" height="1024" loading="lazy">
+                </div>
+                <p class="case-location" data-i18n="card2Meta">Azure, 2018</p>
+                <h2 data-i18n="caseDetail3Title">Control de horas extras</h2>
+                <p class="case-editorial-desc" data-i18n="caseDetail3Ctx">La empresa necesitaba registrar y aprobar horas extras sin depender de hojas de cálculo dispersas que nadie terminaba de cuadrar a fin de mes.</p>
+                <p class="case-editorial-desc" data-i18n="caseDetail3Work">Desarrollé APIs REST en .NET conectadas a SQL Server con interfaz en Angular y despliegue en Azure, dejando el registro centralizado y fácil de auditar.</p>
+                <div class="case-editorial-foot">
+                  <span class="case-editorial-stack" data-i18n="caseStack2">.NET, Angular, SQL Server y Azure.</span>
+                  <span class="case-arrow-btn" aria-hidden="true">&rarr;</span>
+                </div>
+              </article>
+
+              <article class="solid-card bg-apricot case-editorial-card" data-gallery-index="3" tabindex="0" role="button">
+                <div class="case-editorial-art">
+                  <img src="assets/card-reconocimientos.png" alt="Ilustración Reconocimientos a empresas socialmente responsables" width="1024" height="1024" loading="lazy">
+                </div>
+                <p class="case-location" data-i18n="card3Meta">México, 2021</p>
+                <h2 data-i18n="caseDetail4Title">Reconocimientos a empresas socialmente responsables</h2>
+                <p class="case-editorial-desc" data-i18n="caseDetail4Ctx">No existía ninguna plataforma. Había que armar desde cero el registro de perfiles, las postulaciones y el proceso de votación sin que el sitio cediera en fechas límite.</p>
+                <p class="case-editorial-desc" data-i18n="caseDetail4Work">Construí el backend en Laravel, la interfaz en Vue y el modelo de datos en MySQL para sostener todo el flujo de postulación y votación de forma ordenada.</p>
+                <div class="case-editorial-foot">
+                  <span class="case-editorial-stack" data-i18n="caseStack3">Laravel, Vue y MySQL.</span>
+                  <span class="case-arrow-btn" aria-hidden="true">&rarr;</span>
+                </div>
+              </article>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="inner-section">
+        <div class="container">
+          <div class="section-bar">
+            <h2 class="section-bar-title" data-i18n="problemsTitle">Qué ataco.</h2>
+            <p class="section-bar-note" data-i18n="problemsSubtitle">
+              Lo que suele romperse cuando un sistema crece durante años y nadie tuvo tiempo de ordenarlo.
+            </p>
+          </div>
+
+          <div class="warm-matrix-grid">
+            <article class="solid-card bg-cornsilk warm-matrix-cell">
+              <svg class="duotone-icon" viewBox="0 0 64 64" fill="none" aria-hidden="true">
+                <rect x="10" y="16" width="32" height="32" rx="4" fill="#d4a373" fill-opacity="0.45" stroke="#101926" stroke-width="2"/>
+                <rect x="22" y="10" width="32" height="32" rx="4" fill="#fefae0" stroke="#101926" stroke-width="2"/>
+                <path d="M30 22h16M30 28h10M30 34h14" stroke="#101926" stroke-width="2" stroke-linecap="round"/>
+              </svg>
+              <h3 data-i18n="prob1Title">Código antiguo que nadie quiere tocar</h3>
+              <p data-i18n="prob1Desc">Aplicaciones en Java 8, JSP o .NET viejo donde un módulo entero depende de la memoria de una sola persona. Primero leo, documento qué hace y recién después cambio algo para que el negocio siga andando.</p>
+            </article>
+
+            <article class="solid-card bg-dust warm-matrix-cell">
+              <svg class="duotone-icon" viewBox="0 0 64 64" fill="none" aria-hidden="true">
+                <circle cx="28" cy="28" r="15" fill="#edd892" stroke="#101926" stroke-width="2"/>
+                <path d="M22 28c2.5-4 9.5-4 12 0-2.5 4-9.5 4-12 0z" stroke="#101926" stroke-width="2"/>
+                <circle cx="28" cy="28" r="2.2" fill="#101926"/>
+                <path d="M39 39l13 13" stroke="#101926" stroke-width="2.4" stroke-linecap="round"/>
+              </svg>
+              <h3 data-i18n="prob2Title">IA metida a las apuradas</h3>
+              <p data-i18n="prob2Desc">Código generado que nadie revisó, prompts con datos sensibles de clientes y agentes con permisos de administrador porque «así funcionaba rápido». Reviso qué entra, qué sale y qué queda registrado.</p>
+            </article>
+
+            <article class="solid-card bg-gold warm-matrix-cell">
+              <svg class="duotone-icon" viewBox="0 0 64 64" fill="none" aria-hidden="true">
+                <ellipse cx="32" cy="18" rx="18" ry="6.5" fill="#fefae0" stroke="#101926" stroke-width="2"/>
+                <path d="M14 18v24c0 3.6 8 6.5 18 6.5s18-2.9 18-6.5V18" stroke="#101926" stroke-width="2"/>
+                <path d="M14 30c0 3.6 8 6.5 18 6.5s18-2.9 18-6.5" stroke="#101926" stroke-width="1.8" stroke-dasharray="3 3"/>
+              </svg>
+              <h3 data-i18n="prob3Title">Consultas que se congelan con el histórico</h3>
+              <p data-i18n="prob3Desc">Reportes que tardan minutos porque la tabla creció y nadie puso índices ni separó consultas. Mido dónde se frena, corrijo la base de datos y el usuario vuelve a tener su información en segundos.</p>
+            </article>
+
+            <article class="solid-card bg-caramel warm-matrix-cell">
+              <svg class="duotone-icon" viewBox="0 0 64 64" fill="none" aria-hidden="true">
+                <path d="M12 46L28 18l10 14 14-18" stroke="#101926" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+                <circle cx="28" cy="18" r="5" fill="#fefae0" stroke="#101926" stroke-width="2"/>
+                <circle cx="52" cy="14" r="4.5" fill="#101926"/>
+                <path d="M10 52h44" stroke="#101926" stroke-width="2" stroke-linecap="round"/>
+              </svg>
+              <h3 data-i18n="prob4Title">Deploys que dan terror los viernes</h3>
+              <p data-i18n="prob4Desc">Subir cambios a mano, sin pruebas ni vuelta atrás, convierte cada ajuste en una apuesta. Armo despliegues automatizados con rollback para que actualizar la web no deje a tus clientes viendo un error.</p>
+            </article>
+
+            <article class="solid-card bg-ash-sage warm-matrix-cell">
+              <svg class="duotone-icon" viewBox="0 0 64 64" fill="none" aria-hidden="true">
+                <rect x="8" y="20" width="16" height="24" rx="4" fill="#fefae0" stroke="#101926" stroke-width="2"/>
+                <rect x="40" y="20" width="16" height="24" rx="4" fill="#fefae0" stroke="#101926" stroke-width="2"/>
+                <path d="M24 28h16M35 23l5 5-5 5M40 38H24M29 33l-5 5 5 5" stroke="#101926" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+              <h3 data-i18n="prob5Title">Sistemas que no se hablan entre sí</h3>
+              <p data-i18n="prob5Desc">El mismo cliente guardado distinto en tres bases y alguien copiando datos a mano. Defino contratos claros entre APIs para que la información de la empresa sea una sola y esté al alcance.</p>
+            </article>
+
+            <article class="solid-card bg-khaki warm-matrix-cell">
+              <svg class="duotone-icon" viewBox="0 0 64 64" fill="none" aria-hidden="true">
+                <circle cx="20" cy="20" r="6" fill="#fefae0" stroke="#101926" stroke-width="2"/>
+                <circle cx="44" cy="20" r="6" fill="#ffe9b3" stroke="#101926" stroke-width="2"/>
+                <circle cx="32" cy="44" r="6" fill="#101926"/>
+                <path d="M26 20h12M23 25l6 14M41 25l-6 14" stroke="#101926" stroke-width="2" stroke-linecap="round"/>
+              </svg>
+              <h3 data-i18n="prob6Title">Equipos donde cada quien programa a su manera</h3>
+              <p data-i18n="prob6Desc">Si cada desarrollador despliega distinto y nadie revisa el código del otro, el mantenimiento se vuelve caro. Pongo reglas simples de ramas y revisión que el equipo realmente pueda cumplir.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="footer-backdrop" aria-hidden="true">
+        <img src="assets/footer-mesh.jpg" alt="" class="footer-backdrop-img" width="1024" height="576" loading="lazy" decoding="async">
+        <div class="footer-overlay-fade"></div>
+      </div>
+
+      <div class="container footer-content">
+        <a href="#inicio" class="footer-wordmark" aria-label="Volver arriba — Guajilodev">Guajilodev</a>
+        <div class="footer-meta-row">
+          <p class="footer-copyright" data-i18n="footerCopyright">&copy; 2027 José Tovar</p>
+          <span class="vertical-divider vertical-divider--footer" aria-hidden="true"></span>
+          <nav class="footer-nav" aria-label="Enlaces de contacto">
+            <a href="mailto:guajilodev@proton.me" class="footer-link" data-i18n="footerEmail">Correo</a>
+            <a href="https://www.linkedin.com/in/jose-luis-tovar-fernandez/" class="footer-link" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+            <a href="https://github.com/Guajilodev" class="footer-link" target="_blank" rel="noopener noreferrer">GitHub</a>
+          </nav>
+        </div>
+      </div>
+    </footer>
+  </div>
+
+  <dialog id="lightboxDialog" class="site-dialog lightbox-dialog" closedby="any" aria-labelledby="lightboxTitle">
+    <div class="lightbox-panel">
+      <button type="button" class="dialog-close-btn lightbox-close-btn" data-close-dialog aria-label="Cerrar visor">&times;</button>
+      <button type="button" class="lightbox-nav-btn lightbox-prev" id="lightboxPrev" aria-label="Caso anterior">&#8249;</button>
+      <figure class="lightbox-figure">
+        <div class="lightbox-media">
+          <img src="" alt="" id="lightboxImg" class="lightbox-img" width="1024" height="1024">
+        </div>
+        <figcaption class="lightbox-caption">
+          <p class="lightbox-meta" id="lightboxMeta"></p>
+          <h2 id="lightboxTitle" class="lightbox-title"></h2>
+          <p class="lightbox-label" data-i18n="caseContextLabel">Qué pasaba</p>
+          <p id="lightboxContext" class="lightbox-desc"></p>
+          <p class="lightbox-label" data-i18n="caseWorkLabel">Qué hice</p>
+          <p id="lightboxWork" class="lightbox-desc"></p>
+          <p id="lightboxTags" class="lightbox-tags"></p>
+        </figcaption>
+      </figure>
+      <button type="button" class="lightbox-nav-btn lightbox-next" id="lightboxNext" aria-label="Siguiente caso">&#8250;</button>
+    </div>
+  </dialog>
+
+  <script src="script.js" defer></script>
+</body>
+</html>

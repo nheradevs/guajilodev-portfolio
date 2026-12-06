@@ -1,15 +1,14 @@
-# Cloudflare Pages evalúa estas reglas en orden y solo acepta 301, 302, 303,
-# 307, 308 y reescrituras 200. Los códigos 404 y el flag de forzar eran de
-# Netlify: acá no existen. Cualquier ruta sin coincidencia la responde
-# /404.html automáticamente.
-
-# Archivos del repositorio que no son páginas
-/blog/_template.html  /  301
-/README.md            /  301
-/.gitignore           /  301
-
-# Página retirada: el contenido vive en el artículo de OWASP
-/colofon/        /blog/owasp-top-10-sitio-estatico/  301
-/en/colophon/    /en/blog/owasp-top-10-static-site/  301
-
-# Barra final: Pages normaliza /casos a /casos/ con un 308 propio.
+# 301s desde la estructura anterior (25 URLs, hoy reemplazadas por 9 páginas)
+/blog/auditar-codigo-generado-ia/   /blog-auditar-ia.html   301
+/blog/cuando-no-usar-ia/            /blog-cuando-no-ia.html 301
+/blog/owasp-top-10-sitio-estatico/  /blog-owasp.html        301
+/blog/                              /blog.html              301
+/casos/canal-b2b-telecomunicaciones/ /casos.html            301
+/casos/compras-licitaciones-subastas/ /casos.html           301
+/casos/control-horas-extras/        /casos.html             301
+/casos/reconocimientos-empresas-responsables/ /casos.html    301
+/casos/                             /casos.html             301
+/ia/                                /ia.html                301
+/sobre-mi/                          /sobre-mi.html          301
+/contacto/                          /contacto.html          301
+/en/*                               /                       301
